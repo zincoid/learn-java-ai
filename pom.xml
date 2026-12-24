@@ -11,10 +11,10 @@
     </parent>
 
     <groupId>com.zincoid</groupId>
-    <artifactId>LearnJavaAI</artifactId>
+    <artifactId>learn-java-ai</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>LearnJavaAI</name>
-    <description>LearnJavaAI</description>
+    <name>learn-java-ai</name>
+    <description>learn-java-ai</description>
 
     <properties>
         <java.version>21</java.version>

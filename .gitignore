@@ -1,2 +1,17 @@
-# 项目排除路径
-/target/
+# Maven 和 Java 构建输出
+target/
+/out/
+*.class
+*.log
+
+# IDEA 本机配置
+/.idea/
+*.iml
+
+# 应用运行生成的聊天数据
+/files/chat.json
+/files/chat.properties
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
